@@ -1,0 +1,65 @@
+Show welcome message with emojis.
+
+Ask parent for first name.
+
+If name is empty, ask again until filled.
+
+Ask parent for last name.
+
+If last name is empty, ask again until filled.
+
+Ask parent for age.
+
+If age is less than 18, ask again until valid.
+
+Ask parent for phone number.
+
+If phone number is not 10 digits, ask again until valid.
+
+Ask parent for PIN code.
+
+If PIN code is not 5 digits, ask again until valid.
+
+Ask parent to attest the information (yes/no).
+
+If yes → save profile.
+
+If no → show message that confirmation is required.
+
+Start question for Kid Profiles.
+
+Ask parent to add a kid.
+
+Ask for kid's name (cannot be empty).
+
+Ask for kid's age.
+
+If age is 15 or under → ask for hobbies (comma separated).
+
+Otherwise → show message that kid is not qualified.
+
+Ask if parent wants to add notes for this kid. (Autistic, ADHD ,  people-first language)
+
+Save kid's profile (name, age, hobbies, notes).
+
+Ask if parent wants to add another kid.
+
+If parent says “yes” , repeat all kid profile steps again.
+
+Show summary of all kids:
+
+For each kid → display name, age, hobbies, and notes.
+
+If no hobbies or notes → show “none”.
+
+Show a final message about matching families, connecting, and sending requests.
+
+Demonstrate array skills:
+
+Show first three names from a sample list of kids.
+
+Sort a list of ages and display them.
+
+Sort kids by age from youngest to oldest.
+
+Find kids by matching PIN code.
